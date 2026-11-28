@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T22:22:02Z",
+  "generated_utc": "2026-11-28T22:37:02Z",
   "n_pending": 40,
   "events": [
     {
@@ -23,7 +23,7 @@
       "diagnostics": null,
       "status": "monitoring",
       "monitor_stage": "waiting_for_data",
-      "next_check_utc": "2026-11-28T22:25:04Z",
+      "next_check_utc": "2026-11-28T23:30:05Z",
       "expected_max_los_cm": 1.0,
       "usgs_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
       "escalation_reason": null,
@@ -51,8 +51,19 @@
       "Mw_type": "mb",
       "faulting_class": null,
       "magnitude_band": "",
-      "data_used": [],
-      "n_tracks": 0,
+      "data_used": [
+        {
+          "track": 12,
+          "orbit_dir": "asc",
+          "pair_dates": [
+            "20261115",
+            "20261127"
+          ],
+          "median_coh": 0.324,
+          "status": ""
+        }
+      ],
+      "n_tracks": 1,
       "aoi_half_km": null,
       "in_sequence": false,
       "sequence_n_significant": 0,
@@ -738,7 +749,7 @@
       "diagnostics": null,
       "status": "monitoring",
       "monitor_stage": "waiting_for_data",
-      "next_check_utc": "2026-11-28T22:25:04Z",
+      "next_check_utc": "2026-11-29T04:30:05Z",
       "expected_max_los_cm": 3.2,
       "usgs_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2un",
       "escalation_reason": null,
