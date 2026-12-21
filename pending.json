@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T22:07:25Z",
+  "generated_utc": "2026-12-21T23:07:24Z",
   "n_pending": 40,
   "events": [
     {
@@ -59,8 +59,8 @@
       "result": null,
       "diagnostics": null,
       "status": "monitoring",
-      "monitor_stage": "waiting_for_data",
-      "next_check_utc": "2026-12-21T22:55:07Z",
+      "monitor_stage": "downloaded",
+      "next_check_utc": "2026-12-28T23:02:50Z",
       "expected_max_los_cm": 2.0,
       "usgs_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "escalation_reason": null,
